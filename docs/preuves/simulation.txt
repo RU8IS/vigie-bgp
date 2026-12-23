@@ -1,0 +1,8 @@
+    0 opérateurs filtrent : 100.0 % des réseaux envoient le trafic de Google Ireland Limited vers Pakistan Telecommunication Company Limited
+   10 opérateurs filtrent : 93.5 % des réseaux envoient le trafic de Google Ireland Limited vers Pakistan Telecommunication Company Limited
+   50 opérateurs filtrent : 89.8 % des réseaux envoient le trafic de Google Ireland Limited vers Pakistan Telecommunication Company Limited
+  100 opérateurs filtrent : 85.9 % des réseaux envoient le trafic de Google Ireland Limited vers Pakistan Telecommunication Company Limited
+  250 opérateurs filtrent : 76.0 % des réseaux envoient le trafic de Google Ireland Limited vers Pakistan Telecommunication Company Limited
+  500 opérateurs filtrent : 62.8 % des réseaux envoient le trafic de Google Ireland Limited vers Pakistan Telecommunication Company Limited
+ 1000 opérateurs filtrent : 1.9 % des réseaux envoient le trafic de Google Ireland Limited vers Pakistan Telecommunication Company Limited
+ 2000 opérateurs filtrent : 0.6 % des réseaux envoient le trafic de Google Ireland Limited vers Pakistan Telecommunication Company Limited

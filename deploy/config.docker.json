@@ -1,0 +1,1 @@
+{ "adresse": "0.0.0.0", "port": 8179, "donnees": "/donnees", "journal": "/donnees/alertes.ndjson", "detection": { "surveiller": [] }, "signer": [] }

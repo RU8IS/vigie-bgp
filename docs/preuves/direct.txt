@@ -1,0 +1,7 @@
+Live run on RIPE RIS Live, 2026-12-23T12:36 UTC, 33 minutes, Windows 11, Node.js v26.15.1
+BGP messages        9,120,530
+announcements       23,178,165
+RPKI valid          18,730,597
+RPKI invalid        10,272
+RPKI not found      4,436,699
+alerts raised       4  {"eleve":2,"surveiller":2}

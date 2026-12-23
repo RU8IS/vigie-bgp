@@ -1,0 +1,10 @@
+{
+  "name": "vigie-bgp",
+  "version": "0.1.0",
+  "description": "Détection en direct des détournements de routes BGP, simulation et protection par signatures locales (SLURM).",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "bin": { "vigie-bgp": "src/cli.mjs" },
+  "scripts": { "start": "node src/cli.mjs serveur", "test": "node --test" }
+}

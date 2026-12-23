@@ -1,0 +1,11 @@
+services:
+  vigie:
+    build: .
+    restart: unless-stopped
+    ports: ["127.0.0.1:8179:8179"]
+    volumes: ["donnees:/donnees"]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+volumes:
+  donnees:

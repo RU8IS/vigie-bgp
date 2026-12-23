@@ -1,0 +1,10 @@
+{
+  "adresse": "127.0.0.1",
+  "port": 8179,
+  "donnees": "/var/lib/vigie-bgp",
+  "journal": "/var/lib/vigie-bgp/alertes.ndjson",
+  "webhook": null,
+  "webhookNiveau": "critique",
+  "detection": { "surveiller": ["AS64500", "192.0.2.0/24"], "pairsMin": 3, "seuil": 30 },
+  "signer": []
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vigie BGP</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><h1>Vigie BGP</h1>
+<nav aria-label="Vues"><button data-vue="direct" aria-pressed="true">En direct</button><button data-vue="rejeu" aria-pressed="false">YouTube, 2008</button><button data-vue="simuler" aria-pressed="false">Simuler une attaque</button></nav>
+<p id="etat" role="status">Connexion au flux mondial</p></header>
+<main>
+<div id="scene"><canvas id="globe" role="img" aria-label="Globe des annonces de routes"></canvas><p id="legende"></p></div>
+<aside>
+<section id="vue-direct">
+<dl><div><dt>Messages par seconde</dt><dd id="debit">0</dd></div><div><dt>Annonces analysées</dt><dd id="annonces">0</dd></div><div><dt>Contredisent une signature</dt><dd id="invalides">0</dd></div></dl>
+<h2>Annonces suspectes</h2><p class="aide">Une alerte est un écart à vérifier, pas la preuve d'une attaque.</p>
+<ol id="alertes"><li class="vide">Rien de suspect pour l'instant. Les alertes apparaîtront ici.</li></ol>
+</section>
+<section id="vue-rejeu" hidden>
+<p id="horloge">18:47:57</p><p id="recit"></p>
+<div class="compte"><span id="barre-pirate"></span></div><p id="compte"></p>
+<button id="rejouer" class="action">Rejouer</button>
+<p class="aide">Archives réelles du RIPE NCC, 24 février 2008, heure UTC. Le temps est accéléré.</p>
+</section>
+<section id="vue-simuler" hidden>
+<form id="forme"><label>Réseau visé<input name="victime" value="AS3215" required pattern="(AS|as)?[0-9]+"></label><label>Réseau attaquant<input name="attaquant" value="AS17557" required pattern="(AS|as)?[0-9]+"></label>
+<label>Opérateurs qui filtrent : <output id="nb">0</output><input type="range" name="adoptants" min="0" max="7" value="0" step="1"></label>
+<label class="case"><input type="checkbox" name="protege" checked> L'adresse visée est signée (ROA ou signature locale)</label>
+<button class="action">Lancer l'attaque simulée</button></form>
+<p id="part"></p><p id="phrase"></p><div id="courbe"></div>
+<p class="aide">Calcul sur la carte réelle des opérateurs (CAIDA). Rien n'est envoyé sur Internet.</p>
+</section>
+</aside>
+</main>
+<script type="module" src="/app.js"></script>
+</body></html>

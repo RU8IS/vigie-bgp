@@ -1,0 +1,20 @@
+✔ préfixes IPv4 et IPv6 (1.5558ms)
+✔ bzip2 (5.8268ms)
+✔ validation RPKI de l'origine (0.3211ms)
+✔ validation ASPA du chemin (0.231ms)
+✔ sous-préfixe pirate : alerte, puis fin au retrait (1.3116ms)
+✔ une annonce contraire à une signature est critique (0.2734ms)
+✔ annonces légitimes : aucune alerte (0.9688ms)
+✔ noms : identifiant technique ignoré, même organisation reconnue (0.2087ms)
+✔ il faut plusieurs observateurs, sauf pour mes propres réseaux (0.507ms)
+✔ simulateur : règles commerciales, filtrage et trafic qui suit un voisin détourné (1.1345ms)
+✔ signatures locales : seulement quand l’historique est net (0.2154ms)
+✔ YouTube 2008 : détecté en 12 secondes sur les archives réelles (5.422ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 123.5453

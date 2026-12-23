@@ -1,0 +1,7 @@
+donnees/
+node_modules/
+config.json
+*.log
+*.ndjson
+video/
+exemples/arcs-direct.json
